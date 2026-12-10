@@ -5,6 +5,6 @@
 [4] duplicate_preset status=duplicate no=JN-2026-004271 repeat_no=JN-2026-004271
 [5] first_submit status=created no=JN-2026-550000
 [6] repeat_submit status=duplicate no=JN-2026-550000 same_as_first=true
-[7] utm {"utm_source":"poster","utm_medium":"qrcode","utm_campaign":"autumn"} form_version=join-form/1.0.0
+[7] utm {"utm_source":"test","utm_medium":"shot","utm_campaign":"ac1"} form_version=join-form/1.0.0
 [summary] checks=7 failed=0
 DEMO_EXIT=0
