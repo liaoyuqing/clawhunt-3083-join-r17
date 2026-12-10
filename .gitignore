@@ -3,6 +3,7 @@ node_modules_old_npm/
 dist/
 test-results/
 playwright-report/
+docs/checks/playwright-report.json
 *.local
 .DS_Store
 
